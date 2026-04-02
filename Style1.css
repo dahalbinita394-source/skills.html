@@ -1,0 +1,22 @@
+section div{
+    padding: 30px;
+    margin: 150 px;
+    height: 100px;
+    background-color: red;
+    font-size: 50px;
+    color: black;
+    background-image:url(https://th.bing.com/th/id/OIP.OefjaAlpPF_1YWiy4mh_UgHaJ3?w=162&h=216&c=7&r=0&o=7&pid=1.7&rm=3);
+    justify-content: flex-start;
+    align-items: flex-end;
+
+}
+section{
+    height: 300px;
+    background-color: blueviolet;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.abc{
+    background-image:url((https://th.bing.com/th/id/OIP.OefjaAlpPF_1YWiy4mh_UgHaJ3?w=162&h=216&c=7&r=0&o=7&pid=1.7&rm=3);
+}
